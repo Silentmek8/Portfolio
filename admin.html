@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+
+    <title>Admin Panel — Alaa.DEV</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;600;700&display=swap" />
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="assets/css/admin.css" />
+  </head>
+  <body>
+
+    <!-- ══ LOGIN SCREEN ══ -->
+    <div id="login-screen">
+      <div class="login-box">
+        <div class="login-bar">
+          <span></span><span></span><span></span>
+          <p>admin@portfolio — bash</p>
+        </div>
+        <div class="login-body">
+          <p class="login-pre">/* RESTRICTED ACCESS */</p>
+          <div class="login-logo">ADMIN<span>_</span>PANEL<span class="blink">█</span></div>
+          <p class="login-sub">Alaa.DEV Control Center</p>
+
+          <div class="field-group">
+            <label for="pass-input">PASSWORD_</label>
+            <input type="password" id="pass-input"
+              placeholder="Enter password"
+              autocomplete="current-password"
+              spellcheck="false" />
+          </div>
+
+          <div id="login-error" class="login-error" role="alert" aria-live="polite"></div>
+
+          <button id="login-btn" class="btn btn-full">
+            <i class="fa-solid fa-terminal"></i> ACCESS PANEL
+          </button>
+
+          <p class="login-hint">Default password: <code>admin123</code></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ DASHBOARD ══ -->
+    <div id="dashboard" class="hidden">
+
+      <!-- Sidebar -->
+      <aside id="sidebar">
+        <div class="sidebar-brand">
+          <div class="sidebar-logo">Alaa<span>.</span>DEV</div>
+          <p class="sidebar-sub">CONTROL PANEL</p>
+        </div>
+
+        <nav class="sidebar-nav" aria-label="Dashboard navigation">
+          <button class="nav-btn active" data-panel="overview">
+            <i class="fa-solid fa-gauge-high"></i><span>OVERVIEW</span>
+          </button>
+          <button class="nav-btn" data-panel="hero">
+            <i class="fa-solid fa-house"></i><span>HERO</span>
+          </button>
+          <button class="nav-btn" data-panel="projects">
+            <i class="fa-solid fa-folder-open"></i><span>PROJECTS</span>
+          </button>
+          <button class="nav-btn" data-panel="skills">
+            <i class="fa-solid fa-code"></i><span>SKILLS</span>
+          </button>
+          <button class="nav-btn" data-panel="contact">
+            <i class="fa-solid fa-envelope"></i><span>CONTACT</span>
+          </button>
+          <button class="nav-btn" data-panel="appearance">
+            <i class="fa-solid fa-palette"></i><span>APPEARANCE</span>
+          </button>
+          <button class="nav-btn" data-panel="security">
+            <i class="fa-solid fa-shield-halved"></i><span>SECURITY</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <button id="logout-btn">
+            <i class="fa-solid fa-right-from-bracket"></i><span>LOGOUT</span>
+          </button>
+        </div>
+      </aside>
+
+      <!-- Main area -->
+      <div id="panel-main">
+
+        <!-- Top bar -->
+        <header class="topbar">
+          <div class="topbar-left">
+            <p class="topbar-path">ADMIN / <span id="panel-title">OVERVIEW</span></p>
+            <div class="topbar-status">
+              <span class="status-dot"></span>
+              <span>SYSTEM ONLINE</span>
+            </div>
+          </div>
+          <div class="topbar-right">
+            <a href="index.html" target="_blank" class="btn btn-sm">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> VIEW SITE
+            </a>
+          </div>
+        </header>
+
+        <!-- Panels container -->
+        <div id="panels">
+
+          <!-- ── OVERVIEW ── -->
+          <section id="panel-overview" class="panel active">
+
+            <div class="stats-row">
+              <div class="stat-widget">
+                <i class="fa-solid fa-folder-open"></i>
+                <span class="sw-num" id="ov-projects">6</span>
+                <span class="sw-label">PROJECTS</span>
+              </div>
+              <div class="stat-widget">
+                <i class="fa-solid fa-code"></i>
+                <span class="sw-num" id="ov-skills">6</span>
+                <span class="sw-label">SKILLS</span>
+              </div>
+              <div class="stat-widget">
+                <i class="fa-solid fa-circle-check"></i>
+                <span class="sw-num t-green" id="ov-avail">OPEN</span>
+                <span class="sw-label">STATUS</span>
+              </div>
+              <div class="stat-widget">
+                <i class="fa-solid fa-file-code"></i>
+                <span class="sw-num">4</span>
+                <span class="sw-label">PAGES</span>
+              </div>
+            </div>
+
+            <div class="widget-grid">
+
+              <div class="widget">
+                <div class="widget-hd"><i class="fa-solid fa-bolt"></i> QUICK ACTIONS</div>
+                <div class="widget-bd">
+                  <button class="action-btn" id="ov-toggle-btn">
+                    <i class="fa-solid fa-toggle-on"></i> Toggle Availability
+                  </button>
+                  <button class="action-btn" id="ov-export-btn">
+                    <i class="fa-solid fa-download"></i> Export content.js
+                  </button>
+                  <button class="action-btn danger" id="ov-reset-btn">
+                    <i class="fa-solid fa-rotate-left"></i> Reset All Settings
+                  </button>
+                </div>
+              </div>
+
+              <div class="widget">
+                <div class="widget-hd"><i class="fa-solid fa-link"></i> SITE PAGES</div>
+                <div class="widget-bd">
+                  <a href="index.html"    target="_blank" class="page-link"><i class="fa-solid fa-house"></i> index.html</a>
+                  <a href="projects.html" target="_blank" class="page-link"><i class="fa-solid fa-folder-open"></i> projects.html</a>
+                  <a href="contact.html"  target="_blank" class="page-link"><i class="fa-solid fa-envelope"></i> contact.html</a>
+                  <a href="404.html"      target="_blank" class="page-link"><i class="fa-solid fa-triangle-exclamation"></i> 404.html</a>
+                </div>
+              </div>
+
+              <div class="widget">
+                <div class="widget-hd"><i class="fa-solid fa-circle-info"></i> HOW IT WORKS</div>
+                <div class="widget-bd">
+                  <p class="widget-note">
+                    Changes are saved in your browser's localStorage for
+                    instant preview. To make them permanent across all
+                    devices, click <strong>Export content.js</strong> and
+                    place the file in <code>assets/js/</code>.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ── HERO ── -->
+          <section id="panel-hero" class="panel">
+            <div class="form-card">
+              <div class="form-card-hd">HERO SECTION</div>
+              <div class="form-card-bd">
+
+                <div class="field-group">
+                  <label>AVAILABILITY STATUS_</label>
+                  <div class="toggle-row">
+                    <button class="toggle-btn active" id="avail-btn">
+                      <i class="fa-solid fa-circle"></i>
+                      <span id="avail-label">OPEN TO WORK</span>
+                    </button>
+                    <p class="field-hint">Updates hero badge, terminal & contact status</p>
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <label for="hero-name">DISPLAY NAME_</label>
+                  <input type="text" id="hero-name" placeholder="ALAA ALMEKDAD" spellcheck="false" />
+                </div>
+
+                <div class="field-group">
+                  <label for="hero-role1">ROLE 1_</label>
+                  <input type="text" id="hero-role1" placeholder="FRONTEND DEV" spellcheck="false" />
+                </div>
+
+                <div class="field-group">
+                  <label for="hero-role2">ROLE 2_</label>
+                  <input type="text" id="hero-role2" placeholder="WEB APP PENTESTER" spellcheck="false" />
+                </div>
+
+                <div class="field-group">
+                  <label for="hero-bio">BIO_</label>
+                  <textarea id="hero-bio" rows="3"
+                    placeholder="I build interfaces that users trust — and then I try to break them."
+                    spellcheck="false"></textarea>
+                </div>
+
+                <button class="btn save-btn" id="save-hero-btn">
+                  <i class="fa-solid fa-floppy-disk"></i> SAVE HERO
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- ── PROJECTS ── -->
+          <section id="panel-projects" class="panel">
+            <div class="form-card">
+              <div class="form-card-hd">
+                PROJECT LINKS
+                <span class="hd-badge">GitHub & Live URLs</span>
+              </div>
+              <div class="form-card-bd">
+                <div id="projects-list"></div>
+                <button class="btn save-btn" id="save-projects-btn">
+                  <i class="fa-solid fa-floppy-disk"></i> SAVE LINKS
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- ── SKILLS ── -->
+          <section id="panel-skills" class="panel">
+            <div class="form-card">
+              <div class="form-card-hd">SKILL LEVELS <span class="hd-badge">0 – 100</span></div>
+              <div class="form-card-bd">
+                <div id="skills-list"></div>
+                <button class="btn save-btn" id="save-skills-btn">
+                  <i class="fa-solid fa-floppy-disk"></i> SAVE SKILLS
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- ── CONTACT ── -->
+          <section id="panel-contact" class="panel">
+            <div class="form-card">
+              <div class="form-card-hd">CONTACT INFO</div>
+              <div class="form-card-bd">
+
+                <div class="field-group">
+                  <label for="c-email">EMAIL_</label>
+                  <input type="email" id="c-email" placeholder="alaa@example.com" spellcheck="false" />
+                </div>
+
+                <div class="field-group">
+                  <label for="c-github-url">GITHUB URL_</label>
+                  <input type="url" id="c-github-url" placeholder="https://github.com/username" spellcheck="false" />
+                </div>
+
+                <div class="field-group">
+                  <label for="c-github-handle">GITHUB HANDLE_</label>
+                  <input type="text" id="c-github-handle" placeholder="@username" spellcheck="false" />
+                </div>
+
+                <div class="field-group">
+                  <label for="c-linkedin-url">LINKEDIN URL_</label>
+                  <input type="url" id="c-linkedin-url" placeholder="https://linkedin.com/in/username" spellcheck="false" />
+                </div>
+
+                <div class="field-group">
+                  <label for="c-linkedin-handle">LINKEDIN HANDLE_</label>
+                  <input type="text" id="c-linkedin-handle" placeholder="username" spellcheck="false" />
+                </div>
+
+                <button class="btn save-btn" id="save-contact-btn">
+                  <i class="fa-solid fa-floppy-disk"></i> SAVE CONTACT
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- ── APPEARANCE ── -->
+          <section id="panel-appearance" class="panel">
+            <div class="form-card">
+              <div class="form-card-hd">APPEARANCE</div>
+              <div class="form-card-bd">
+
+                <div class="field-group">
+                  <label>ACCENT COLOR_</label>
+                  <div class="color-row">
+                    <input type="color" id="color-pick" value="#00ff41" />
+                    <input type="text"  id="color-hex"  placeholder="#00ff41" maxlength="7" spellcheck="false" />
+                  </div>
+                  <p class="field-hint">Changes the green accent colour site-wide on export</p>
+                </div>
+
+                <div class="field-group">
+                  <label>BACKGROUND TEXTURE_</label>
+                  <div class="toggle-row">
+                    <button class="toggle-btn active" id="texture-btn">
+                      <i class="fa-solid fa-circle"></i>
+                      <span id="texture-label">ENABLED</span>
+                    </button>
+                  </div>
+                </div>
+
+                <button class="btn save-btn" id="save-appearance-btn">
+                  <i class="fa-solid fa-floppy-disk"></i> SAVE APPEARANCE
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- ── SECURITY ── -->
+          <section id="panel-security" class="panel">
+            <div class="form-card">
+              <div class="form-card-hd">CHANGE PASSWORD</div>
+              <div class="form-card-bd">
+
+                <div class="field-group">
+                  <label for="sec-current">CURRENT PASSWORD_</label>
+                  <input type="password" id="sec-current" autocomplete="current-password" />
+                </div>
+
+                <div class="field-group">
+                  <label for="sec-new">NEW PASSWORD_</label>
+                  <input type="password" id="sec-new" autocomplete="new-password" />
+                </div>
+
+                <div class="field-group">
+                  <label for="sec-confirm">CONFIRM PASSWORD_</label>
+                  <input type="password" id="sec-confirm" autocomplete="new-password" />
+                </div>
+
+                <div id="sec-msg" class="sec-msg" role="alert" aria-live="polite"></div>
+
+                <button class="btn save-btn" id="save-sec-btn">
+                  <i class="fa-solid fa-key"></i> UPDATE PASSWORD
+                </button>
+              </div>
+            </div>
+          </section>
+
+        </div><!-- /panels -->
+      </div><!-- /panel-main -->
+    </div><!-- /dashboard -->
+
+    <!-- Toast -->
+    <div id="toast" role="status" aria-live="polite"></div>
+
+    <script src="assets/js/admin.js"></script>
+  </body>
+</html>

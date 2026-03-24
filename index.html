@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ══ SECURITY HEADERS ══ -->
+    <meta http-equiv="Content-Security-Policy"
+      content="default-src 'self';
+               style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com;
+               font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;
+               script-src 'self';
+               img-src 'self' data: https:;
+               connect-src 'none';
+               object-src 'none';
+               base-uri 'self';
+               form-action 'self';" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    <!-- ══ SEO ══ -->
+    <title>Alaa Almekdad — Frontend Dev &amp; Web App Pentester</title>
+    <meta name="description"
+      content="Alaa Almekdad — Frontend developer and web application pentester. I build secure, beautiful interfaces." />
+    <meta name="author" content="Alaa Almekdad" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- ══ OPEN GRAPH ══ -->
+    <meta property="og:title" content="Alaa Almekdad — Frontend Dev &amp; Web App Pentester" />
+    <meta property="og:description" content="I build interfaces that users trust — and then I try to break them." />
+    <meta property="og:type" content="website" />
+
+    <!-- ══ FONTS (preconnect for performance) ══ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;600;700&display=swap" />
+
+    <!-- ══ FONT AWESOME 6 ══ -->
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+
+    <!-- ══ BOOT SCREEN ══ -->
+    <div id="boot-screen" aria-hidden="true">
+      <div class="boot-terminal">
+        <div class="boot-bar">
+          <span></span><span></span><span></span>
+          <p>system — boot sequence</p>
+        </div>
+        <div class="boot-body">
+          <p class="boot-title">// ALAA.DEV — OS v1.0</p>
+          <div id="boot-output"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ NAVBAR ══ -->
+    <nav id="navbar">
+      <a href="index.html" class="nav-logo">Alaa <span>.</span>DEV</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#about"><i class="fa-solid fa-user" aria-hidden="true"></i> About</a></li>
+        <li><a href="#skills"><i class="fa-solid fa-code" aria-hidden="true"></i> Skills</a></li>
+        <li><a href="#projects"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Projects</a></li>
+        <li><a href="contact.html" class="btn btn-sm"><i class="fa-solid fa-envelope" aria-hidden="true"></i> CONTACT</a></li>
+      </ul>
+    </nav>
+
+    <!-- ══ HERO ══ -->
+    <section id="hero" aria-label="Introduction">
+      <div class="hero-content hero-animate">
+        <p class="hero-tag">AVAILABLE FOR WORK</p>
+
+        <h1>
+          ALAA
+          <span class="hero-name">ALMEKDAD<span class="blink" aria-hidden="true">_</span></span>
+        </h1>
+
+        <p class="hero-roles">FRONTEND DEV <span>//</span> WEB APP PENTESTER</p>
+
+        <p class="hero-bio">
+          I build interfaces that users trust — and then I try to break them.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn">VIEW PROJECTS</a>
+          <a href="#skills" class="btn btn-ghost">MY SKILLS</a>
+          <a href="cv.pdf" download class="btn btn-ghost">
+            <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> DOWNLOAD CV
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-terminal hero-animate hero-animate-delay" aria-label="Terminal preview" role="img">
+        <div class="terminal-bar" aria-hidden="true">
+          <span></span><span></span><span></span>
+          <p>terminal — bash</p>
+        </div>
+        <div class="terminal-body" data-typing>
+          <!-- Populated by typing animation in main.js -->
+          <p><span class="t-green">~</span> whoami</p>
+          <p class="t-output">alaa_almekdad</p>
+          <p><span class="t-green">~</span> cat roles.txt</p>
+          <p class="t-output">frontend_developer</p>
+          <p class="t-output">web_app_pentester</p>
+          <p><span class="t-green">~</span> status</p>
+          <p class="t-output t-green">OPEN TO WORK ✓</p>
+          <p><span class="t-green">~</span> <span class="blink" aria-hidden="true">█</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ ABOUT ══ -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="section-header reveal">
+        <p class="section-tag">ABOUT ME</p>
+        <h2 id="about-heading">Who Am I</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a frontend developer who sees web applications from two angles:
+            the <span class="highlight">builder</span> who crafts them with
+            precision, and the <span class="highlight">attacker</span>
+            who tests their limits.
+          </p>
+          <p>
+            This dual perspective gives me an edge — I write code that is both
+            <span class="highlight">beautiful and secure</span>.
+          </p>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat-card reveal">
+            <span class="stat-number">2+</span>
+            <span class="stat-label">YEARS EXPERIENCE</span>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-number">9</span>
+            <span class="stat-label">SKILLS</span>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-number">∞</span>
+            <span class="stat-label">BUGS HUNTED</span>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-number">01</span>
+            <span class="stat-label">UNIQUE MINDSET</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SKILLS ══ -->
+    <section id="skills" aria-labelledby="skills-heading">
+      <div class="section-header reveal">
+        <p class="section-tag">SKILLS</p>
+        <h2 id="skills-heading">What I Do</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <i class="skill-icon fa-brands fa-html5" aria-hidden="true"></i>
+          <div class="skill-name">HTML / CSS</div>
+          <div class="skill-cat">FRONTEND</div>
+          <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="HTML/CSS skill level">
+            <div class="skill-fill" data-width="90"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <i class="skill-icon fa-brands fa-js" aria-hidden="true"></i>
+          <div class="skill-name">JavaScript</div>
+          <div class="skill-cat">FRONTEND</div>
+          <div class="skill-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript skill level">
+            <div class="skill-fill" data-width="75"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <i class="skill-icon fa-brands fa-wordpress" aria-hidden="true"></i>
+          <div class="skill-name">WordPress</div>
+          <div class="skill-cat">CMS</div>
+          <div class="skill-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="WordPress skill level">
+            <div class="skill-fill" data-width="85"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <i class="skill-icon fa-solid fa-shield-halved" aria-hidden="true"></i>
+          <div class="skill-name">Web App Pentesting</div>
+          <div class="skill-cat">SECURITY</div>
+          <div class="skill-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Web App Pentesting skill level">
+            <div class="skill-fill" data-width="80"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <i class="skill-icon fa-solid fa-pen-nib" aria-hidden="true"></i>
+          <div class="skill-name">Photoshop</div>
+          <div class="skill-cat">DESIGN</div>
+          <div class="skill-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Photoshop skill level">
+            <div class="skill-fill" data-width="80"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <i class="skill-icon fa-solid fa-bezier-curve" aria-hidden="true"></i>
+          <div class="skill-name">Illustrator / InDesign</div>
+          <div class="skill-cat">DESIGN</div>
+          <div class="skill-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Illustrator skill level">
+            <div class="skill-fill" data-width="75"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ CERTIFICATIONS ══ -->
+    <section id="certs" aria-labelledby="certs-heading">
+      <div class="section-header reveal">
+        <p class="section-tag">CERTIFICATIONS</p>
+        <h2 id="certs-heading">Credentials</h2>
+      </div>
+
+      <div class="certs-grid">
+
+        <div class="cert-card reveal">
+          <i class="cert-icon fa-solid fa-shield-halved" aria-hidden="true"></i>
+          <div class="cert-info">
+            <h3 class="cert-title">eJPT</h3>
+            <p class="cert-org">eLearnSecurity</p>
+            <p class="cert-desc">Junior Penetration Tester</p>
+          </div>
+          <span class="cert-badge">VERIFIED</span>
+        </div>
+
+        <div class="cert-card reveal">
+          <i class="cert-icon fa-solid fa-lock" aria-hidden="true"></i>
+          <div class="cert-info">
+            <h3 class="cert-title">Google Cybersecurity</h3>
+            <p class="cert-org">Google / Coursera</p>
+            <p class="cert-desc">Professional Certificate</p>
+          </div>
+          <span class="cert-badge">VERIFIED</span>
+        </div>
+
+        <div class="cert-card reveal">
+          <i class="cert-icon fa-solid fa-flag" aria-hidden="true"></i>
+          <div class="cert-info">
+            <h3 class="cert-title">Pro Hacker</h3>
+            <p class="cert-org">HackTheBox</p>
+            <p class="cert-desc">Rank — Active Player</p>
+          </div>
+          <span class="cert-badge">ACTIVE</span>
+        </div>
+
+        <div class="cert-card reveal">
+          <i class="cert-icon fa-solid fa-trophy" aria-hidden="true"></i>
+          <div class="cert-info">
+            <h3 class="cert-title">Top 1%</h3>
+            <p class="cert-org">TryHackMe</p>
+            <p class="cert-desc">Global Ranking</p>
+          </div>
+          <span class="cert-badge">ACTIVE</span>
+        </div>
+
+        <div class="cert-card reveal">
+          <i class="cert-icon fa-solid fa-code" aria-hidden="true"></i>
+          <div class="cert-info">
+            <h3 class="cert-title">Responsive Web Design</h3>
+            <p class="cert-org">freeCodeCamp</p>
+            <p class="cert-desc">Full Certification</p>
+          </div>
+          <span class="cert-badge">VERIFIED</span>
+        </div>
+
+        <div class="cert-card reveal">
+          <i class="cert-icon fa-brands fa-js" aria-hidden="true"></i>
+          <div class="cert-info">
+            <h3 class="cert-title">JavaScript Algorithms</h3>
+            <p class="cert-org">freeCodeCamp</p>
+            <p class="cert-desc">Data Structures & Algorithms</p>
+          </div>
+          <span class="cert-badge">VERIFIED</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══ PROJECTS ══ -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="section-header reveal">
+        <p class="section-tag">PROJECTS</p>
+        <h2 id="projects-heading">What I've Built</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <i class="project-icon fa-solid fa-laptop-code" aria-hidden="true"></i>
+            <div class="project-links">
+              <a href="#" class="project-link" rel="noopener noreferrer" aria-label="View Portfolio on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+              <a href="#" class="project-link" rel="noopener noreferrer" aria-label="View Portfolio live"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live</a>
+            </div>
+          </div>
+          <h3 class="project-title">Portfolio Website</h3>
+          <p class="project-desc">
+            Designed and built this personal portfolio from scratch with a hacker-terminal aesthetic. Focused on performance, accessibility, and security hardening.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <i class="project-icon fa-solid fa-bug" aria-hidden="true"></i>
+            <div class="project-links">
+              <a href="#" class="project-link" rel="noopener noreferrer" aria-label="View Web Scanner on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+              <a href="#" class="project-link" rel="noopener noreferrer" aria-label="View Web Scanner demo"><i class="fa-solid fa-play" aria-hidden="true"></i> Demo</a>
+            </div>
+          </div>
+          <h3 class="project-title">Web Vulnerability Scanner</h3>
+          <p class="project-desc">
+            A lightweight tool for detecting common web vulnerabilities including XSS, SQLi, and open redirects. Built for authorized testing environments.
+          </p>
+          <div class="project-tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">Security</span>
+            <span class="tag">OWASP</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <i class="project-icon fa-solid fa-gauge-high" aria-hidden="true"></i>
+            <div class="project-links">
+              <a href="#" class="project-link" rel="noopener noreferrer" aria-label="View Dashboard on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+              <a href="#" class="project-link" rel="noopener noreferrer" aria-label="View Dashboard live"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live</a>
+            </div>
+          </div>
+          <h3 class="project-title">Secure Business Dashboard</h3>
+          <p class="project-desc">
+            Custom WordPress dashboard with hardened security — disabled REST API exposure, enforced strict CSP, and custom admin authentication flow.
+          </p>
+          <div class="project-tags">
+            <span class="tag">WordPress</span>
+            <span class="tag">PHP</span>
+            <span class="tag">Security</span>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="section-cta reveal">
+        <a href="projects.html" class="btn">VIEW ALL PROJECTS</a>
+      </div>
+    </section>
+
+    <!-- ══ FOOTER ══ -->
+    <footer id="footer">
+      <div class="footer-content">
+        <div class="footer-top">
+          <div class="footer-logo" aria-label="Alaa Dev">Alaa <span>.</span>DEV</div>
+          <p class="footer-tagline">Building secure digital experiences.</p>
+        </div>
+        <nav class="footer-social" aria-label="Social links">
+          <a href="#" class="footer-link" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+          <a href="#" class="footer-link" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
+          <a href="projects.html" class="footer-link"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Projects</a>
+          <a href="contact.html" class="footer-link"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact</a>
+        </nav>
+        <div class="footer-divider"></div>
+        <p class="footer-copy">
+          <span class="t-green" aria-hidden="true">©</span> 2025 Alaa Almekdad — All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- ══ BACK TO TOP ══ -->
+    <button id="back-to-top" aria-label="Back to top" title="Back to top">
+      <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="assets/js/content.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

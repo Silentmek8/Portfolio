@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ══ SECURITY HEADERS ══ -->
+    <meta http-equiv="Content-Security-Policy"
+      content="default-src 'self';
+               style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com;
+               font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;
+               script-src 'self';
+               img-src 'self' data: https:;
+               connect-src 'none';
+               object-src 'none';
+               base-uri 'self';
+               form-action 'none';" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    <!-- ══ SEO ══ -->
+    <title>Projects — Alaa Almekdad</title>
+    <meta name="description"
+      content="Frontend development and web security projects by Alaa Almekdad." />
+    <meta name="author" content="Alaa Almekdad" />
+
+    <!-- ══ FONTS ══ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;600;700&display=swap" />
+
+    <!-- ══ FONT AWESOME 6 ══ -->
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+
+    <!-- ══ NAVBAR ══ -->
+    <nav id="navbar">
+      <a href="index.html" class="nav-logo">Alaa <span>.</span>DEV</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="index.html#about"><i class="fa-solid fa-user" aria-hidden="true"></i> About</a></li>
+        <li><a href="index.html#skills"><i class="fa-solid fa-code" aria-hidden="true"></i> Skills</a></li>
+        <li><a href="projects.html" class="active-page"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Projects</a></li>
+        <li><a href="contact.html" class="btn btn-sm"><i class="fa-solid fa-envelope" aria-hidden="true"></i> CONTACT</a></li>
+      </ul>
+    </nav>
+
+    <!-- ══ PAGE HERO ══ -->
+    <div class="page-hero">
+      <div>
+        <a href="index.html" class="page-hero-back">← BACK TO HOME</a>
+        <p class="section-tag">PROJECTS</p>
+        <h1>All Projects</h1>
+      </div>
+    </div>
+
+    <!-- ══ ALL PROJECTS ══ -->
+    <section id="all-projects" aria-labelledby="projects-heading">
+
+      <div class="filter-bar reveal" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all">ALL</button>
+        <button class="filter-btn" data-filter="frontend">FRONTEND</button>
+        <button class="filter-btn" data-filter="security">SECURITY</button>
+        <button class="filter-btn" data-filter="design">DESIGN</button>
+        <button class="filter-btn" data-filter="wordpress">WORDPRESS</button>
+      </div>
+
+      <div class="all-projects-grid">
+
+        <article class="project-card reveal" data-category="frontend security">
+          <div class="project-top">
+            <i class="project-icon fa-solid fa-laptop-code" aria-hidden="true"></i>
+            <div class="project-links">
+              <a href="#" class="project-link" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+              <a href="#" class="project-link" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live</a>
+            </div>
+          </div>
+          <h3 class="project-title">Portfolio Website</h3>
+          <p class="project-desc">
+            Personal portfolio built from scratch with security hardening — strict CSP headers,
+            no third-party scripts, sanitized inputs, ARIA labels, and hacker-terminal aesthetics.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Security</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="security">
+          <div class="project-top">
+            <i class="project-icon fa-solid fa-bug" aria-hidden="true"></i>
+            <div class="project-links">
+              <a href="#" class="project-link" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+              <a href="#" class="project-link" rel="noopener noreferrer"><i class="fa-solid fa-play" aria-hidden="true"></i> Demo</a>
+            </div>
+          </div>
+          <h3 class="project-title">Web Vulnerability Scanner</h3>
+          <p class="project-desc">
+            Lightweight tool for detecting common web vulnerabilities: XSS, SQLi, open redirects,
+            and misconfigured headers. Designed for authorized testing environments only.
+          </p>
+          <div class="project-tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">Security</span>
+            <span class="tag">OWASP</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="wordpress security">
+          <div class="project-top">
+            <i class="project-icon fa-solid fa-gauge-high" aria-hidden="true"></i>
+            <div class="project-links">
+              <a href="#" class="project-link" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+              <a href="#" class="project-link" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live</a>
+            </div>
+          </div>
+          <h3 class="project-title">Secure Business Dashboard</h3>
+          <p class="project-desc">
+            Custom WordPress dashboard with hardened security — disabled REST API exposure,
+            enforced strict CSP, and custom admin authentication flow.
+          </p>
+          <div class="project-tags">
+            <span class="tag">WordPress</span>
+            <span class="tag">PHP</span>
+            <span class="tag">Security</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="security">
+          <div class="project-top">
+            <i class="project-icon fa-solid fa-flag" aria-hidden="true"></i>
+            <div class="project-links">
+              <a href="#" class="project-link" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+            </div>
+          </div>
+          <h3 class="project-title">CTF Write-ups Blog</h3>
+          <p class="project-desc">
+            Documenting Capture-The-Flag challenge solutions. Covers web exploitation, IDOR,
+            SSRF, JWT attacks, and more. Built to give back to the security community.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Security</span>
+            <span class="tag">CTF</span>
+            <span class="tag">Web Exploitation</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="frontend design">
+          <div class="project-top">
+            <i class="project-icon fa-solid fa-swatchbook" aria-hidden="true"></i>
+            <div class="project-links">
+              <a href="#" class="project-link" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+              <a href="#" class="project-link" rel="noopener noreferrer"><i class="fa-brands fa-figma" aria-hidden="true"></i> Figma</a>
+            </div>
+          </div>
+          <h3 class="project-title">Dark UI Design System</h3>
+          <p class="project-desc">
+            A comprehensive dark-themed UI component library — buttons, forms, cards, modals,
+            and navigation patterns. Includes full Figma source files.
+          </p>
+          <div class="project-tags">
+            <span class="tag">CSS</span>
+            <span class="tag">Design</span>
+            <span class="tag">Figma</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="wordpress frontend">
+          <div class="project-top">
+            <i class="project-icon fa-solid fa-cart-shopping" aria-hidden="true"></i>
+            <div class="project-links">
+              <a href="#" class="project-link" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+              <a href="#" class="project-link" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live</a>
+            </div>
+          </div>
+          <h3 class="project-title">E-Commerce WordPress Theme</h3>
+          <p class="project-desc">
+            Custom WooCommerce theme with performance optimization — lazy loading, critical CSS
+            inlining, deferred scripts, and a 95+ Lighthouse score.
+          </p>
+          <div class="project-tags">
+            <span class="tag">WordPress</span>
+            <span class="tag">WooCommerce</span>
+            <span class="tag">Performance</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ══ FOOTER ══ -->
+    <footer id="footer">
+      <div class="footer-content">
+        <div class="footer-top">
+          <div class="footer-logo">Alaa <span>.</span>DEV</div>
+          <p class="footer-tagline">Building secure digital experiences.</p>
+        </div>
+        <nav class="footer-social" aria-label="Footer links">
+          <a href="#" class="footer-link" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+          <a href="#" class="footer-link" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
+          <a href="index.html" class="footer-link"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+          <a href="contact.html" class="footer-link"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact</a>
+        </nav>
+        <div class="footer-divider"></div>
+        <p class="footer-copy">
+          <span class="t-green" aria-hidden="true">©</span> 2025 Alaa Almekdad — All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- ══ BACK TO TOP ══ -->
+    <button id="back-to-top" aria-label="Back to top" title="Back to top">
+      <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="assets/js/content.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

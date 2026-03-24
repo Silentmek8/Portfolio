@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ══ SECURITY HEADERS ══ -->
+    <meta http-equiv="Content-Security-Policy"
+      content="default-src 'self';
+               style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com;
+               font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;
+               script-src 'self';
+               img-src 'self' data:;
+               connect-src 'none';
+               object-src 'none';
+               base-uri 'self';
+               form-action 'self';" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    <!-- ══ SEO ══ -->
+    <title>Contact — Alaa Almekdad</title>
+    <meta name="description"
+      content="Get in touch with Alaa Almekdad for freelance work, security consulting, or collaborations." />
+    <meta name="author" content="Alaa Almekdad" />
+
+    <!-- ══ FONTS ══ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;600;700&display=swap" />
+
+    <!-- ══ FONT AWESOME 6 ══ -->
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+
+    <!-- ══ NAVBAR ══ -->
+    <nav id="navbar">
+      <a href="index.html" class="nav-logo">Alaa <span>.</span>DEV</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="index.html#about"><i class="fa-solid fa-user" aria-hidden="true"></i> About</a></li>
+        <li><a href="index.html#skills"><i class="fa-solid fa-code" aria-hidden="true"></i> Skills</a></li>
+        <li><a href="projects.html"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Projects</a></li>
+        <li><a href="contact.html" class="btn btn-sm active-page"><i class="fa-solid fa-envelope" aria-hidden="true"></i> CONTACT</a></li>
+      </ul>
+    </nav>
+
+    <!-- ══ PAGE HERO ══ -->
+    <div class="page-hero">
+      <div>
+        <a href="index.html" class="page-hero-back">← BACK TO HOME</a>
+        <p class="section-tag">CONTACT</p>
+        <h1>Get In Touch</h1>
+      </div>
+    </div>
+
+    <!-- ══ CONTACT SECTION ══ -->
+    <section id="contact-section" aria-labelledby="contact-heading">
+      <div class="contact-grid">
+
+        <!-- Info column -->
+        <div class="contact-info reveal">
+          <h2 id="contact-heading">Let's Work Together</h2>
+          <p>
+            Whether you need a secure web application, a frontend audit,
+            or a full penetration test — I'm available for freelance work
+            and security consulting.
+          </p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <span class="contact-item-label"><i class="fa-solid fa-envelope" aria-hidden="true"></i> EMAIL_</span>
+              <a href="mailto:alaa@example.com" class="contact-item-value">
+                alaa@example.com
+              </a>
+              <button class="copy-btn" data-copy="alaa@example.com" aria-label="Copy email address">
+                <i class="fa-regular fa-copy" aria-hidden="true"></i>
+              </button>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item-label"><i class="fa-brands fa-github" aria-hidden="true"></i> GITHUB_</span>
+              <a href="#" class="contact-item-value" rel="noopener noreferrer">
+                @alaa-almekdad
+              </a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item-label"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LINKEDIN_</span>
+              <a href="#" class="contact-item-value" rel="noopener noreferrer">
+                alaa-almekdad
+              </a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item-label"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> STATUS_</span>
+              <span class="contact-item-value t-green">OPEN TO WORK</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form column -->
+        <div class="reveal">
+          <form
+            class="contact-form"
+            id="contact-form"
+            novalidate
+            aria-label="Contact form"
+          >
+            <div class="form-group">
+              <label for="name">NAME_</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your name"
+                required
+                maxlength="100"
+                autocomplete="name"
+                spellcheck="false"
+              />
+              <span class="form-error" id="name-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">EMAIL_</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="your@email.com"
+                required
+                maxlength="254"
+                autocomplete="email"
+                spellcheck="false"
+              />
+              <span class="form-error" id="email-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">SUBJECT_</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="What's this about?"
+                required
+                maxlength="200"
+                spellcheck="false"
+              />
+              <span class="form-error" id="subject-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">MESSAGE_</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Tell me about your project..."
+                required
+                maxlength="2000"
+                spellcheck="false"
+              ></textarea>
+              <span class="form-error" id="message-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-full">SEND MESSAGE</button>
+
+            <div class="form-success" id="form-success" role="status" aria-live="polite">
+              MESSAGE_SENT ✓ — I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══ FOOTER ══ -->
+    <footer id="footer">
+      <div class="footer-content">
+        <div class="footer-top">
+          <div class="footer-logo">Alaa <span>.</span>DEV</div>
+          <p class="footer-tagline">Building secure digital experiences.</p>
+        </div>
+        <nav class="footer-social" aria-label="Footer links">
+          <a href="#" class="footer-link" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+          <a href="#" class="footer-link" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
+          <a href="projects.html" class="footer-link"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Projects</a>
+          <a href="contact.html" class="footer-link"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact</a>
+        </nav>
+        <div class="footer-divider"></div>
+        <p class="footer-copy">
+          <span class="t-green" aria-hidden="true">©</span> 2025 Alaa Almekdad — All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- ══ BACK TO TOP ══ -->
+    <button id="back-to-top" aria-label="Back to top" title="Back to top">
+      <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="assets/js/content.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ══ SECURITY HEADERS ══ -->
+    <meta http-equiv="Content-Security-Policy"
+      content="default-src 'self';
+               style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com;
+               font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;
+               script-src 'self';
+               img-src 'self' data:;
+               connect-src 'none';
+               object-src 'none';
+               base-uri 'self';
+               form-action 'none';" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    <title>404 — Page Not Found | Alaa Almekdad</title>
+    <meta name="robots" content="noindex, nofollow" />
+
+    <!-- ══ FONTS ══ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;600;700&display=swap" />
+
+    <!-- ══ FONT AWESOME 6 ══ -->
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+
+    <!-- ══ NAVBAR ══ -->
+    <nav id="navbar">
+      <a href="index.html" class="nav-logo">Alaa <span>.</span>DEV</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="index.html#about"><i class="fa-solid fa-user" aria-hidden="true"></i> About</a></li>
+        <li><a href="index.html#skills"><i class="fa-solid fa-code" aria-hidden="true"></i> Skills</a></li>
+        <li><a href="projects.html"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Projects</a></li>
+        <li><a href="contact.html" class="btn btn-sm"><i class="fa-solid fa-envelope" aria-hidden="true"></i> CONTACT</a></li>
+      </ul>
+    </nav>
+
+    <!-- ══ 404 ══ -->
+    <main id="not-found" aria-labelledby="error-heading">
+
+      <div class="not-found-terminal hero-terminal">
+        <div class="terminal-bar" aria-hidden="true">
+          <span></span><span></span><span></span>
+          <p>terminal — bash</p>
+        </div>
+        <div class="terminal-body">
+          <p><span class="t-green">~</span> GET /this-page HTTP/1.1</p>
+          <p class="t-output" style="color: var(--red);">HTTP 404 — Page not found</p>
+          <p><span class="t-green">~</span> ls /pages</p>
+          <p class="t-output">index.html</p>
+          <p class="t-output">projects.html</p>
+          <p class="t-output">contact.html</p>
+          <p><span class="t-green">~</span> <span class="blink" aria-hidden="true">█</span></p>
+        </div>
+      </div>
+
+      <span class="not-found-code" aria-hidden="true">404</span>
+      <p class="not-found-label" id="error-heading">PAGE_NOT_FOUND</p>
+      <p class="not-found-desc">
+        Looks like you've wandered somewhere that doesn't exist.<br>
+        Even the best pentesters hit dead ends.
+      </p>
+      <a href="index.html" class="btn"><i class="fa-solid fa-house" aria-hidden="true"></i> GO HOME</a>
+
+    </main>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
